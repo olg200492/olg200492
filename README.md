@@ -26,6 +26,8 @@ I like replacing manual, error-prone procedures with something repeatable and re
 | 🛟 **Disaster recovery** | Pipeline-driven Snowflake replication and failback; DR environments and runbooks for Airflow, a semantic-layer service and data-load services |
 | 🔐 **Security automation** | Password → key-pair authentication, zero-downtime key rotation, Vault access, IaC scanning in CI, allowlist-based input validation |
 | 🚀 **CI/CD** | Shared GitLab templates, manual approval gates, migrating pipelines between GitLab instances |
+| 🐧 **Linux** | Server administration and troubleshooting, systemd services, users and permissions, package management, log analysis, Bash automation |
+| 🌐 **Networking** | TCP/IP, DNS, TLS/certificates, SSH, firewalls and security groups, VNets/VPCs and subnets, load balancers, private endpoints, troubleshooting with `curl`, `dig`, `traceroute` and `tcpdump` |
 
 ### 🛠️ Tech stack
 
